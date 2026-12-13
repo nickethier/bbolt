@@ -141,3 +141,101 @@ targets:
       profile: auto
       contract: verify/leaf-bucket/Contract.lean
       proof: verify/leaf-bucket/Proof.lean
+    - name: bucket-inc
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: InBucket.IncSequence
+      profile: auto
+      contract: verify/bucket-inc/Contract.lean
+      proof: verify/bucket-inc/Proof.lean
+    - name: bucket-set-root
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: InBucket.SetRootPage
+      profile: auto
+      contract: verify/bucket-set-root/Contract.lean
+      proof: verify/bucket-set-root/Proof.lean
+    - name: bucket-set-sequence
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: InBucket.SetInSequence
+      profile: auto
+      contract: verify/bucket-set-sequence/Contract.lean
+      proof: verify/bucket-set-sequence/Proof.lean
+    - name: page-set-id
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.SetId
+      profile: auto
+      contract: verify/page-set-id/Contract.lean
+      proof: verify/page-set-id/Proof.lean
+    - name: page-set-flags
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.SetFlags
+      profile: auto
+      contract: verify/page-set-flags/Contract.lean
+      proof: verify/page-set-flags/Proof.lean
+    - name: page-set-count
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.SetCount
+      profile: auto
+      contract: verify/page-set-count/Contract.lean
+      proof: verify/page-set-count/Proof.lean
+    - name: page-set-overflow
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.SetOverflow
+      profile: auto
+      contract: verify/page-set-overflow/Contract.lean
+      proof: verify/page-set-overflow/Proof.lean
+    - name: branch-set-pos
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: branchPageElement.SetPos
+      profile: auto
+      contract: verify/branch-set-pos/Contract.lean
+      proof: verify/branch-set-pos/Proof.lean
+    - name: branch-set-ksize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: branchPageElement.SetKsize
+      profile: auto
+      contract: verify/branch-set-ksize/Contract.lean
+      proof: verify/branch-set-ksize/Proof.lean
+    - name: branch-set-pgid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: branchPageElement.SetPgid
+      profile: auto
+      contract: verify/branch-set-pgid/Contract.lean
+      proof: verify/branch-set-pgid/Proof.lean
+    - name: leaf-set-flags
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.SetFlags
+      profile: auto
+      contract: verify/leaf-set-flags/Contract.lean
+      proof: verify/leaf-set-flags/Proof.lean
+    - name: leaf-set-pos
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.SetPos
+      profile: auto
+      contract: verify/leaf-set-pos/Contract.lean
+      proof: verify/leaf-set-pos/Proof.lean
+    - name: leaf-set-ksize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.SetKsize
+      profile: auto
+      contract: verify/leaf-set-ksize/Contract.lean
+      proof: verify/leaf-set-ksize/Proof.lean
+    - name: leaf-set-vsize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.SetVsize
+      profile: auto
+      contract: verify/leaf-set-vsize/Contract.lean
+      proof: verify/leaf-set-vsize/Proof.lean
