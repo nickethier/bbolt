@@ -379,3 +379,24 @@ targets:
       profile: auto
       contract: verify/meta-set-root/Contract.lean
       proof: verify/meta-set-root/Proof.lean
+    - name: pgids-len
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Pgids.Len
+      profile: auto
+      contract: verify/pgids-len/Contract.lean
+      proof: verify/pgids-len/Proof.lean
+    - name: pgids-less
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Pgids.Less
+      profile: auto
+      contract: verify/pgids-less/Contract.lean
+      proof: verify/pgids-less/Proof.lean
+    - name: pgids-swap
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Pgids.Swap
+      profile: auto
+      contract: verify/pgids-swap/Contract.lean
+      proof: verify/pgids-swap/Proof.lean
