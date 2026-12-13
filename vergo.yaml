@@ -239,3 +239,143 @@ targets:
       profile: auto
       contract: verify/leaf-set-vsize/Contract.lean
       proof: verify/leaf-set-vsize/Proof.lean
+    - name: meta-magic
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.Magic
+      profile: auto
+      contract: verify/meta-magic/Contract.lean
+      proof: verify/meta-magic/Proof.lean
+    - name: meta-set-magic
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetMagic
+      profile: auto
+      contract: verify/meta-set-magic/Contract.lean
+      proof: verify/meta-set-magic/Proof.lean
+    - name: meta-version
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.Version
+      profile: auto
+      contract: verify/meta-version/Contract.lean
+      proof: verify/meta-version/Proof.lean
+    - name: meta-set-version
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetVersion
+      profile: auto
+      contract: verify/meta-set-version/Contract.lean
+      proof: verify/meta-set-version/Proof.lean
+    - name: meta-pagesize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.PageSize
+      profile: auto
+      contract: verify/meta-pagesize/Contract.lean
+      proof: verify/meta-pagesize/Proof.lean
+    - name: meta-set-pagesize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetPageSize
+      profile: auto
+      contract: verify/meta-set-pagesize/Contract.lean
+      proof: verify/meta-set-pagesize/Proof.lean
+    - name: meta-flags
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.Flags
+      profile: auto
+      contract: verify/meta-flags/Contract.lean
+      proof: verify/meta-flags/Proof.lean
+    - name: meta-set-flags
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetFlags
+      profile: auto
+      contract: verify/meta-set-flags/Contract.lean
+      proof: verify/meta-set-flags/Proof.lean
+    - name: meta-freelist
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.Freelist
+      profile: auto
+      contract: verify/meta-freelist/Contract.lean
+      proof: verify/meta-freelist/Proof.lean
+    - name: meta-set-freelist
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetFreelist
+      profile: auto
+      contract: verify/meta-set-freelist/Contract.lean
+      proof: verify/meta-set-freelist/Proof.lean
+    - name: meta-pgid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.Pgid
+      profile: auto
+      contract: verify/meta-pgid/Contract.lean
+      proof: verify/meta-pgid/Proof.lean
+    - name: meta-set-pgid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetPgid
+      profile: auto
+      contract: verify/meta-set-pgid/Contract.lean
+      proof: verify/meta-set-pgid/Proof.lean
+    - name: meta-txid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.Txid
+      profile: auto
+      contract: verify/meta-txid/Contract.lean
+      proof: verify/meta-txid/Proof.lean
+    - name: meta-set-txid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetTxid
+      profile: auto
+      contract: verify/meta-set-txid/Contract.lean
+      proof: verify/meta-set-txid/Proof.lean
+    - name: meta-checksum
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.Checksum
+      profile: auto
+      contract: verify/meta-checksum/Contract.lean
+      proof: verify/meta-checksum/Proof.lean
+    - name: meta-set-checksum
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetChecksum
+      profile: auto
+      contract: verify/meta-set-checksum/Contract.lean
+      proof: verify/meta-set-checksum/Proof.lean
+    - name: meta-persisted
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.IsFreelistPersisted
+      profile: auto
+      contract: verify/meta-persisted/Contract.lean
+      proof: verify/meta-persisted/Proof.lean
+    - name: meta-inc-txid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.IncTxid
+      profile: auto
+      contract: verify/meta-inc-txid/Contract.lean
+      proof: verify/meta-inc-txid/Proof.lean
+    - name: meta-dec-txid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.DecTxid
+      profile: auto
+      contract: verify/meta-dec-txid/Contract.lean
+      proof: verify/meta-dec-txid/Proof.lean
+    - name: meta-set-root
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Meta.SetRootBucket
+      profile: auto
+      contract: verify/meta-set-root/Contract.lean
+      proof: verify/meta-set-root/Proof.lean
