@@ -1,0 +1,87 @@
+version: 1
+platforms: [linux/amd64, linux/386]
+targets:
+    - name: bucket-init
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: NewInBucket
+      profile: auto
+      contract: verify/bucket-init/Contract.lean
+      proof: verify/bucket-init/Proof.lean
+    - name: bucket-root
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: InBucket.RootPage
+      profile: auto
+      contract: verify/bucket-root/Contract.lean
+      proof: verify/bucket-root/Proof.lean
+    - name: bucket-sequence
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: InBucket.InSequence
+      profile: auto
+      contract: verify/bucket-sequence/Contract.lean
+      proof: verify/bucket-sequence/Proof.lean
+    - name: page-branch
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.IsBranchPage
+      profile: auto
+      contract: verify/page-branch/Contract.lean
+      proof: verify/page-branch/Proof.lean
+    - name: page-leaf
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.IsLeafPage
+      profile: auto
+      contract: verify/page-leaf/Contract.lean
+      proof: verify/page-leaf/Proof.lean
+    - name: page-meta
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.IsMetaPage
+      profile: auto
+      contract: verify/page-meta/Contract.lean
+      proof: verify/page-meta/Proof.lean
+    - name: page-freelist
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.IsFreelistPage
+      profile: auto
+      contract: verify/page-freelist/Contract.lean
+      proof: verify/page-freelist/Proof.lean
+    - name: page-valid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.IsValidPage
+      profile: auto
+      contract: verify/page-valid/Contract.lean
+      proof: verify/page-valid/Proof.lean
+    - name: page-id
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.Id
+      profile: auto
+      contract: verify/page-id/Contract.lean
+      proof: verify/page-id/Proof.lean
+    - name: page-flags
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.Flags
+      profile: auto
+      contract: verify/page-flags/Contract.lean
+      proof: verify/page-flags/Proof.lean
+    - name: page-count
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.Count
+      profile: auto
+      contract: verify/page-count/Contract.lean
+      proof: verify/page-count/Proof.lean
+    - name: page-overflow
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: Page.Overflow
+      profile: auto
+      contract: verify/page-overflow/Contract.lean
+      proof: verify/page-overflow/Proof.lean
