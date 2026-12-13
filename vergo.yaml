@@ -85,3 +85,59 @@ targets:
       profile: auto
       contract: verify/page-overflow/Contract.lean
       proof: verify/page-overflow/Proof.lean
+    - name: branch-pos
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: branchPageElement.Pos
+      profile: auto
+      contract: verify/branch-pos/Contract.lean
+      proof: verify/branch-pos/Proof.lean
+    - name: branch-ksize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: branchPageElement.Ksize
+      profile: auto
+      contract: verify/branch-ksize/Contract.lean
+      proof: verify/branch-ksize/Proof.lean
+    - name: branch-pgid
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: branchPageElement.Pgid
+      profile: auto
+      contract: verify/branch-pgid/Contract.lean
+      proof: verify/branch-pgid/Proof.lean
+    - name: leaf-flags
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.Flags
+      profile: auto
+      contract: verify/leaf-flags/Contract.lean
+      proof: verify/leaf-flags/Proof.lean
+    - name: leaf-pos
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.Pos
+      profile: auto
+      contract: verify/leaf-pos/Contract.lean
+      proof: verify/leaf-pos/Proof.lean
+    - name: leaf-ksize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.Ksize
+      profile: auto
+      contract: verify/leaf-ksize/Contract.lean
+      proof: verify/leaf-ksize/Proof.lean
+    - name: leaf-vsize
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.Vsize
+      profile: auto
+      contract: verify/leaf-vsize/Contract.lean
+      proof: verify/leaf-vsize/Proof.lean
+    - name: leaf-bucket
+      engine: lean
+      package: go.etcd.io/bbolt/internal/common
+      func: leafPageElement.IsBucketEntry
+      profile: auto
+      contract: verify/leaf-bucket/Contract.lean
+      proof: verify/leaf-bucket/Proof.lean
